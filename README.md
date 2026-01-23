@@ -9,10 +9,10 @@ A standalone Go-based tool to clone, build, and capture logs for Java Maven proj
 
 Java Maven Build Runner is a standalone automation tool written in Go that:
 
-- 📦 **Clones** Java Maven projects from GitHub (public or private)
-- 🔨 **Builds** projects using `mvn clean install`
-- 📝 **Captures** detailed build logs to a file
-- 🐳 **Runs** anywhere via Docker
+-  **Clones** Java Maven projects from GitHub (public or private)
+-  **Builds** projects using `mvn clean install`
+-  **Captures** detailed build logs to a file
+-  **Runs** anywhere via Docker
 
 The tool is designed to work across a wide range of real-world Java codebases, handling common variations in Maven project structure while providing clear, reproducible build results.
 
@@ -102,8 +102,8 @@ export GITHUB_TOKEN=ghp_xxxxxxxxxxxx
 ## Creating a GitHub Personal Access Token
 
 A GitHub Personal Access Token (PAT) is required for:
-- 🔒 Cloning **private repositories**
-- 🚀 Avoiding **rate limits** on public repositories
+-  Cloning **private repositories**
+-  Avoiding **rate limits** on public repositories
 
 ### Steps to Create a Token
 
@@ -115,7 +115,7 @@ A GitHub Personal Access Token (PAT) is required for:
    - **Note**: Give it a descriptive name like "maven-build-runner"
    - **Expiration**: Choose based on your needs
    - **Scopes**: Select the following:
-     - ✅ `repo` (Full control of private repositories)
+     -  `repo` (Full control of private repositories)
 
 4. Click **"Generate token"**
 
@@ -135,7 +135,7 @@ export GITHUB_TOKEN=ghp_xxxxxxxxxxxx
 docker run -e GITHUB_TOKEN=ghp_xxxx maven-build-runner -r owner/repo
 ```
 
-> ⚠️ **Security Note**: Never commit your token to version control. Use environment variables or secrets management.
+>  **Security Note**: Never commit your token to version control. Use environment variables or secrets management.
 
 ---
 
