@@ -1,0 +1,15 @@
+services:
+  build-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: maven-build-runner
+    environment:
+      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
+      - MAVEN_OPTS=${MAVEN_OPTS:--Xmx512m}
+    volumes:
+      # Mount output directory for build logs
+      - ./output:/output
+    working_dir: /output
+    # Override command via CLI, e.g.:
+    # docker-compose run build-runner --repo https://github.com/user/repo -o /output/build.log

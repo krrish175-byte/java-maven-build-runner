@@ -3,6 +3,8 @@
 # =====================
 /bin/
 /dist/
+maven-build-runner
+output/
 *.exe
 *.exe~
 *.dll
