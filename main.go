@@ -12,12 +12,10 @@ import (
 	"github.com/krrish175-byte/java-maven-build-runner/internal/maven"
 )
 
-// Version information
 var (
 	version = "1.0.0"
 )
 
-// Config holds the application configuration
 type Config struct {
 	RepoURL    string
 	Token      string
@@ -28,17 +26,14 @@ type Config struct {
 }
 
 func main() {
-	// Parse flags
 	config := parseFlags()
 
-	// Validate config
 	if err := validateConfig(config); err != nil {
 		fmt.Fprintf(os.Stderr, "Error: %v\n", err)
 		flag.Usage()
 		os.Exit(1)
 	}
 
-	// Run the build
 	exitCode := run(config)
 	os.Exit(exitCode)
 }
@@ -59,7 +54,6 @@ func parseFlags() *Config {
 	flag.BoolVar(&config.Cleanup, "cleanup", true, "Clean up cloned repository after build")
 	flag.StringVar(&config.MavenOpts, "maven-opts", "", "Additional Maven options (e.g., -Xmx512m)")
 
-	// Check for token in environment variable
 	if envToken := os.Getenv("GITHUB_TOKEN"); envToken != "" && config.Token == "" {
 		config.Token = envToken
 	}
@@ -86,7 +80,6 @@ func validateConfig(config *Config) error {
 }
 
 func run(config *Config) int {
-	// Initialize logger
 	absOutputPath, err := filepath.Abs(config.OutputFile)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Error resolving output path: %v\n", err)
@@ -105,11 +98,9 @@ func run(config *Config) int {
 	log.Info("Output log: %s", absOutputPath)
 	log.Divider()
 
-	// Step 1: Detect environment
 	log.Step(1, "Detecting build environment...")
 	maven.DetectJavaVersion(log)
 
-	// Step 2: Clone repository
 	log.Step(2, "Cloning repository...")
 	cloneOpts := git.CloneOptions{
 		RepoURL: config.RepoURL,
@@ -123,18 +114,15 @@ func run(config *Config) int {
 		return 1
 	}
 
-	// Cleanup on exit if requested
 	if config.Cleanup {
 		defer git.Cleanup(repoDir, log)
 	} else {
 		log.Info("Repository cloned to: %s (cleanup disabled)", repoDir)
 	}
 
-	// Step 3: Detect Maven version
 	log.Step(3, "Detecting Maven version...")
 	maven.DetectMavenVersion(repoDir, log)
 
-	// Step 4: Run Maven build
 	log.Step(4, "Running Maven build...")
 	buildOpts := maven.BuildOptions{
 		ProjectDir: repoDir,
@@ -150,7 +138,6 @@ func run(config *Config) int {
 		return 1
 	}
 
-	// Step 5: Report results
 	log.Step(5, "Build completed!")
 	log.Divider()
 
@@ -169,7 +156,6 @@ func run(config *Config) int {
 	return 1
 }
 
-// formatDuration formats a duration in a human-readable way
 func formatDuration(d time.Duration) string {
 	if d < time.Second {
 		return fmt.Sprintf("%dms", d.Milliseconds())
