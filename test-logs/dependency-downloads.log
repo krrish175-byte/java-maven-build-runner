@@ -1,0 +1,423 @@
+[2026-01-24 12:04:10] [INFO] Starting Java Maven Build Runner v1.0.0
+[2026-01-24 12:04:10] [INFO] Repository: https://github.com/google/gson
+[2026-01-24 12:04:10] [INFO] Output log: /Users/krrishbiswas/Desktop/java-maven-build-runner/dependency-downloads.log
+════════════════════════════════════════════════════════════════════════════════
+[2026-01-24 12:04:10] [STEP 1] Detecting build environment...
+[2026-01-24 12:04:10] [INFO] Java version: openjdk version "20.0.2" 2023-07-18
+[2026-01-24 12:04:10] [STEP 2] Cloning repository...
+[2026-01-24 12:04:10] [INFO] Cloning repository to: /var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson
+[2026-01-24 12:04:11] [SUCCESS] Repository cloned successfully
+[2026-01-24 12:04:11] [STEP 3] Detecting Maven version...
+[2026-01-24 12:04:12] [INFO] Maven version: Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1)
+[2026-01-24 12:04:12] [STEP 4] Running Maven build...
+[2026-01-24 12:04:12] [SUCCESS] Found pom.xml in project directory
+[2026-01-24 12:04:12] [INFO] Running: mvn clean install -DskipTests -B -e
+════════════════════════════════════════════════════════════════════════════════
+[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 8 modules
+[INFO] Installing Central Publishing features
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Gson Parent                                                        [pom]
+[INFO] Gson                                                               [jar]
+[INFO] Test: Java Platform Module System (JPMS)                           [jar]
+[INFO] Test: GraalVM Native Image                                         [jar]
+[INFO] Test: Code shrinking (ProGuard / R8)                               [jar]
+[INFO] Gson Extras                                                        [jar]
+[INFO] Gson Metrics                                                       [jar]
+[INFO] Gson Protobuf Support                                              [jar]
+[INFO] 
+[INFO] ------------------< com.google.code.gson:gson-parent >------------------
+[INFO] Building Gson Parent 2.13.3-SNAPSHOT                               [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gson-parent ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ gson-parent ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ gson-parent ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 15 files clean - 0 needs changes to be clean, 15 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ gson-parent ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ gson-parent ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/pom.xml to /tmp/new-repo/com/google/code/gson/gson-parent/2.13.3-SNAPSHOT/gson-parent-2.13.3-SNAPSHOT.pom
+[INFO] 
+[INFO] ---------------------< com.google.code.gson:gson >----------------------
+[INFO] Building Gson 2.13.3-SNAPSHOT                                      [2/8]
+[INFO]   from gson/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gson ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ gson ---
+[INFO] 
+[INFO] --- templating:3.0.0:filter-sources (filtering-java-templates) @ gson ---
+[INFO] Copying files with filtering to temporary directory.
+[INFO] Copying 1 resource from src/main/java-templates to target/templates-tmp3706336932
+[INFO] Copied 1 files to output directory: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/generated-sources/java-templates
+[INFO] Source directory: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/generated-sources/java-templates added.
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ gson ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ gson ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 86 source files with javac [debug deprecation release 8] to target/classes
+[INFO] 
+[INFO] --- bnd:6.4.0:bnd-process (default) @ gson ---
+[WARNING] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/pom.xml [0:0]: Export com.google.gson,  has 1,  private references [com.google.gson.internal]
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ gson ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ gson ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 123 source files with javac [debug deprecation release 17] to target/test-classes
+[INFO] 
+[INFO] --- resources:3.4.0:copy-resources (pre-obfuscate-class) @ gson ---
+[INFO] Copying 2 resources from target/test-classes/com/google/gson/functional to target/test-classes-obfuscated-injar/com/google/gson/functional
+[INFO] 
+[INFO] --- proguard:2.7.0:proguard (obfuscate-test-class) @ gson ---
+[INFO] execute ProGuard [-injars, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/test-classes-obfuscated-injar'(!META-INF/maven/**,**/*.class), -libraryjars, '/tmp/new-repo/com/google/errorprone/error_prone_annotations/2.45.0/error_prone_annotations-2.45.0.jar', -outjars, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/test-classes-obfuscated-outjar', -include, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/src/test/resources/testcases-proguard.conf', -libraryjars, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/classes', -libraryjars, '/Users/krrishbiswas/.sdkman/candidates/java/20.0.2-open/jmods/java.base.jmod', -printmapping, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/proguard_map.txt', -printseeds, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/proguard_seed.txt']
+[INFO] proguard jar: [/tmp/new-repo/com/guardsquare/proguard-base/7.8.2/proguard-base-7.8.2.jar, /tmp/new-repo/com/guardsquare/proguard-core/9.2.0/proguard-core-9.2.0.jar]
+ [proguard] ProGuard, version 7.8.2
+[INFO] 
+[INFO] --- resources:3.4.0:copy-resources (post-obfuscate-class) @ gson ---
+[INFO] Copying 2 resources from target/test-classes-obfuscated-outjar/com/google/gson/functional to target/test-classes/com/google/gson/functional
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ gson ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ gson ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/gson-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- moditect:1.3.0.Final:add-module-info (add-module-info) @ gson ---
+[INFO] 
+[INFO] --- failsafe:3.5.4:integration-test (default) @ gson ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ gson ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 209 files clean - 0 needs changes to be clean, 209 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ gson ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- failsafe:3.5.4:verify (default) @ gson ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ gson ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/pom.xml to /tmp/new-repo/com/google/code/gson/gson/2.13.3-SNAPSHOT/gson-2.13.3-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/gson-2.13.3-SNAPSHOT.jar to /tmp/new-repo/com/google/code/gson/gson/2.13.3-SNAPSHOT/gson-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] -------------------< com.google.code.gson:test-jpms >-------------------
+[INFO] Building Test: Java Platform Module System (JPMS) 2.13.3-SNAPSHOT  [3/8]
+[INFO]   from test-jpms/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ test-jpms ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ test-jpms ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ test-jpms ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-jpms/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ test-jpms ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug deprecation release 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ test-jpms ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-jpms/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ test-jpms ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug deprecation release 11 module-path] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ test-jpms ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ test-jpms ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-jpms/target/test-jpms-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ test-jpms ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 6 files clean - 0 needs changes to be clean, 6 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ test-jpms ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ test-jpms ---
+[INFO] Skipping artifact installation
+[INFO] 
+[INFO] ------------< com.google.code.gson:test-graal-native-image >------------
+[INFO] Building Test: GraalVM Native Image 2.13.3-SNAPSHOT                [4/8]
+[INFO]   from test-graal-native-image/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ test-graal-native-image ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ test-graal-native-image ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ test-graal-native-image ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-graal-native-image/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ test-graal-native-image ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ test-graal-native-image ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ test-graal-native-image ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug deprecation release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ test-graal-native-image ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ test-graal-native-image ---
+[INFO] Skipping packaging of the jar
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ test-graal-native-image ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ test-graal-native-image ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ test-graal-native-image ---
+[INFO] Skipping artifact installation
+[INFO] 
+[INFO] -----------------< com.google.code.gson:test-shrinker >-----------------
+[INFO] Building Test: Code shrinking (ProGuard / R8) 2.13.3-SNAPSHOT      [5/8]
+[INFO]   from test-shrinker/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ test-shrinker ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ test-shrinker ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ test-shrinker ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ test-shrinker ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 18 source files with javac [debug deprecation release 8] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ test-shrinker ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ test-shrinker ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug deprecation release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ test-shrinker ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ test-shrinker ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/target/test-shrinker-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- proguard:2.7.0:proguard (default) @ test-shrinker ---
+[INFO] execute ProGuard [-injars, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/target/test-shrinker-2.13.3-SNAPSHOT.jar'(!META-INF/maven/**), -injars, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/gson/target/classes'(!META-INF/MANIFEST.MF,!META-INF/maven/**), -injars, '/tmp/new-repo/com/google/errorprone/error_prone_annotations/2.45.0/error_prone_annotations-2.45.0.jar'(!META-INF/MANIFEST.MF,!META-INF/maven/**), -outjars, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/target/proguard-output.jar', -include, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/proguard.pro', -libraryjars, '/Users/krrishbiswas/.sdkman/candidates/java/20.0.2-open/jmods/java.base.jmod', -libraryjars, '/Users/krrishbiswas/.sdkman/candidates/java/20.0.2-open/jmods/java.sql.jmod', -libraryjars, '/Users/krrishbiswas/.sdkman/candidates/java/20.0.2-open/jmods/java.compiler.jmod', -printmapping, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/target/proguard_map.txt', -printseeds, '/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/target/proguard_seed.txt', -include, /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/test-shrinker/../gson/src/main/resources/META-INF/proguard/gson.pro]
+[INFO] proguard jar: [/tmp/new-repo/com/guardsquare/proguard-base/7.8.2/proguard-base-7.8.2.jar, /tmp/new-repo/com/guardsquare/proguard-core/9.2.0/proguard-core-9.2.0.jar]
+ [proguard] ProGuard, version 7.8.2
+ [proguard] Note: com.google.gson.internal.GsonTypes calls 'Class.getDeclaringClass'
+ [proguard] Note: com.google.gson.internal.UnsafeAllocator: can't find dynamically referenced class sun.misc.Unsafe
+ [proguard] Note: com.google.gson.internal.UnsafeAllocator accesses a declared field 'theUnsafe' dynamically
+ [proguard] Note: com.google.gson.internal.UnsafeAllocator accesses a method 'allocateInstance(java.lang.Class)' dynamically
+ [proguard] Note: com.google.gson.internal.reflect.ReflectionHelper$RecordSupportedHelper accesses a method 'getType()' dynamically
+ [proguard] Warning: can't derive deserialized type from fromJson() invocation in com/example/Main.fromJson(Lcom/google/gson/Gson;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+ [proguard] Warning: can't derive serialized type from toJson() invocation in com/example/Main.lambda$testTypeTokenWriteRead$2(Lcom/google/gson/Gson;Ljava/util/function/Supplier;)Ljava/lang/String;
+ [proguard] Warning: can't derive deserialized type from fromJson() invocation in com/example/NoSerializedNameMain.runTestNoArgsConstructor()Ljava/lang/String;
+ [proguard] Warning: can't derive deserialized type from fromJson() invocation in com/example/NoSerializedNameMain.runTestNoJdkUnsafe()Ljava/lang/String;
+ [proguard] Warning: can't derive deserialized type from fromJson() invocation in com/example/NoSerializedNameMain.runTestHasArgsConstructor()Ljava/lang/String;
+[INFO] 
+[INFO] --- shade:3.6.1:shade (default) @ test-shrinker ---
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] 
+[INFO] --- exec:3.6.2:java (r8) @ test-shrinker ---
+[INFO] 
+[INFO] --- failsafe:3.5.4:integration-test (default) @ test-shrinker ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ test-shrinker ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 19 files clean - 0 needs changes to be clean, 19 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ test-shrinker ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- failsafe:3.5.4:verify (default) @ test-shrinker ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ test-shrinker ---
+[INFO] Skipping artifact installation
+[INFO] 
+[INFO] ------------------< com.google.code.gson:gson-extras >------------------
+[INFO] Building Gson Extras 2.13.3-SNAPSHOT                               [6/8]
+[INFO]   from extras/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gson-extras ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ gson-extras ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gson-extras ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/extras/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ gson-extras ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug deprecation release 8] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gson-extras ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/extras/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ gson-extras ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug deprecation release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ gson-extras ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ gson-extras ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/extras/target/gson-extras-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ gson-extras ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 13 files clean - 0 needs changes to be clean, 13 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ gson-extras ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ gson-extras ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/extras/pom.xml to /tmp/new-repo/com/google/code/gson/gson-extras/2.13.3-SNAPSHOT/gson-extras-2.13.3-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/extras/target/gson-extras-2.13.3-SNAPSHOT.jar to /tmp/new-repo/com/google/code/gson/gson-extras/2.13.3-SNAPSHOT/gson-extras-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] -----------------< com.google.code.gson:gson-metrics >------------------
+[INFO] Building Gson Metrics 2.13.3-SNAPSHOT                              [7/8]
+[INFO]   from metrics/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gson-metrics ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ gson-metrics ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gson-metrics ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ gson-metrics ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 6 source files with javac [debug deprecation release 8] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gson-metrics ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/metrics/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ gson-metrics ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ gson-metrics ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ gson-metrics ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/metrics/target/gson-metrics-2.13.3-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ gson-metrics ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 6 files clean - 0 needs changes to be clean, 6 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ gson-metrics ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ gson-metrics ---
+[INFO] Skipping artifact installation
+[INFO] 
+[INFO] ---------------------< com.google.code.gson:proto >---------------------
+[INFO] Building Gson Protobuf Support 2.13.3-SNAPSHOT                     [8/8]
+[INFO]   from proto/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ proto ---
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-versions) @ proto ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ proto ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/proto/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ proto ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug deprecation release 8] to target/classes
+[INFO] 
+[INFO] --- protobuf:4.0.3:generate-test (default) @ proto ---
+[INFO] Resolving artifact "com.google.protobuf:protoc:exe:osx-aarch_64:4.33.1"
+[INFO] Registering "/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/proto/target/generated-test-sources/protobuf" as a Maven test source root for compiler plugins
+[INFO] All sources will be compiled, as no previous build data was detected
+[INFO] Generating source code from 2 proto source files and 0 descriptor files (discovered a total of 2 proto source files and 0 descriptor files)
+[INFO] Invoking protoc. Enable debug logs (--debug --errors) for more details
+[INFO] protoc (pid 80252) returned exit code 0 (success) after 214ms
+[INFO] PROTOC SUCCEEDED: Protoc invocation succeeded.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ proto ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/proto/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ proto ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 6 source files with javac [debug deprecation release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ proto ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ proto ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/proto/target/gson-proto.jar
+[INFO] 
+[INFO] --- spotless:3.1.0:check (default) @ proto ---
+[INFO] Index file does not exist. Fallback to an empty index
+[INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Spotless.Java is keeping 5 files clean - 0 needs changes to be clean, 5 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] 
+[INFO] --- artifact:3.6.1:buildinfo (default) @ proto ---
+[INFO] Auto-skipping goal because module skips install and/or deploy
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ proto ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/proto/pom.xml to /tmp/new-repo/com/google/code/gson/proto/2.13.3-SNAPSHOT/proto-2.13.3-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/gson/proto/target/gson-proto.jar to /tmp/new-repo/com/google/code/gson/proto/2.13.3-SNAPSHOT/proto-2.13.3-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Gson Parent 2.13.3-SNAPSHOT:
+[INFO] 
+[INFO] Gson Parent ........................................ SUCCESS [  0.490 s]
+[INFO] Gson ............................................... SUCCESS [  4.829 s]
+[INFO] Test: Java Platform Module System (JPMS) ........... SUCCESS [  0.424 s]
+[INFO] Test: GraalVM Native Image ......................... SUCCESS [  0.103 s]
+[INFO] Test: Code shrinking (ProGuard / R8) ............... SUCCESS [  4.841 s]
+[INFO] Gson Extras ........................................ SUCCESS [  0.215 s]
+[INFO] Gson Metrics ....................................... SUCCESS [  0.126 s]
+[INFO] Gson Protobuf Support .............................. SUCCESS [  0.582 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.755 s
+[INFO] Finished at: 2026-01-24T12:04:24+05:30
+[INFO] ------------------------------------------------------------------------
+════════════════════════════════════════════════════════════════════════════════
+[2026-01-24 12:04:24] [STEP 5] Build completed!
+════════════════════════════════════════════════════════════════════════════════
+[2026-01-24 12:04:24] [SUCCESS] BUILD SUCCESSFUL
+[2026-01-24 12:04:24] [INFO] Duration: 12.3s
+[2026-01-24 12:04:24] [INFO] Full build log saved to: /Users/krrishbiswas/Desktop/java-maven-build-runner/dependency-downloads.log
+[2026-01-24 12:04:24] [INFO] Cleaning up cloned repository...

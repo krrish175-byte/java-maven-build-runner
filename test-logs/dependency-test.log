@@ -1,0 +1,449 @@
+[2026-01-24 11:30:35] [INFO] Starting Java Maven Build Runner v1.0.0
+[2026-01-24 11:30:35] [INFO] Repository: https://github.com/javaparser/javaparser
+[2026-01-24 11:30:35] [INFO] Output log: /Users/krrishbiswas/Desktop/java-maven-build-runner/dependency-test.log
+════════════════════════════════════════════════════════════════════════════════
+[2026-01-24 11:30:35] [STEP 1] Detecting build environment...
+[2026-01-24 11:30:35] [INFO] Java version: openjdk version "20.0.2" 2023-07-18
+[2026-01-24 11:30:35] [STEP 2] Cloning repository...
+[2026-01-24 11:30:35] [INFO] Cloning repository to: /var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser
+[2026-01-24 11:30:47] [SUCCESS] Repository cloned successfully
+[2026-01-24 11:30:47] [STEP 3] Detecting Maven version...
+[2026-01-24 11:30:47] [INFO] Maven version: Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1)
+[2026-01-24 11:30:47] [STEP 4] Running Maven build...
+[2026-01-24 11:30:47] [SUCCESS] Found pom.xml in project directory
+[2026-01-24 11:30:47] [INFO] Running: mvn clean install -DskipTests -B -e
+════════════════════════════════════════════════════════════════════════════════
+[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] Inspecting build with total of 9 modules
+[INFO] Installing Central Publishing features
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] javaparser-parent                                                  [pom]
+[INFO] com.github.javaparser:javaparser-core                              [jar]
+[INFO] com.github.javaparser:javaparser-core-testing                      [jar]
+[INFO] com.github.javaparser:javaparser-core-testing-bdd                  [jar]
+[INFO] com.github.javaparser:javaparser-core-generators                   [jar]
+[INFO] com.github.javaparser:javaparser-core-metamodel-generator          [jar]
+[INFO] com.github.javaparser:javaparser-core-serialization                [jar]
+[INFO] com.github.javaparser:javaparser-symbol-solver-core                [jar]
+[INFO] com.github.javaparser:javaparser-symbol-solver-testing             [jar]
+[INFO] 
+[INFO] --------------< com.github.javaparser:javaparser-parent >---------------
+[INFO] Building javaparser-parent 3.28.1-SNAPSHOT                         [1/9]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-parent ---
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-parent ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-parent/3.28.1-SNAPSHOT/javaparser-parent-3.28.1-SNAPSHOT.pom
+[INFO] 
+[INFO] ---------------< com.github.javaparser:javaparser-core >----------------
+[INFO] Building com.github.javaparser:javaparser-core 3.28.1-SNAPSHOT     [2/9]
+[INFO]   from javaparser-core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-core ---
+[INFO] 
+[INFO] --- ph-javacc:4.1.5:javacc (javacc) @ javaparser-core ---
+ParserGeneratorCC Version 1.1.4 (ParserGeneratorCC)
+(type "pgcc" with no arguments for help)
+Reading from file /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/javacc/java.jj ...
+Warning: Line 47, Column 5: Bad option name "STATIC".  Option setting will be ignored.
+Warning: Choice conflict involving two expansions at
+         line 1207, column 21 and line 1215, column 21 respectively.
+         A common prefix is: "record" "module"
+         Consider using a lookahead of 3 or more for earlier expansion.
+Warning: Choice conflict involving two expansions at
+         line 1209, column 21 and line 1215, column 21 respectively.
+         A common prefix is: "enum" "module"
+         Consider using a lookahead of 3 or more for earlier expansion.
+Warning: Choice conflict involving two expansions at
+         line 1211, column 21 and line 1215, column 21 respectively.
+         A common prefix is: "@"
+         Consider using a lookahead of 2 for earlier expansion.
+Warning: Choice conflict involving two expansions at
+         line 1213, column 21 and line 1215, column 21 respectively.
+         A common prefix is: "open" "module"
+         Consider using a lookahead of 3 or more for earlier expansion.
+Warning: Choice conflict in [...] construct at line 3118, column 5.
+         Expansion nested within construct and expansion following construct
+         have common prefixes, one of which is: "="
+         Consider using a lookahead of 2 or more for nested expansion.
+Warning: Line 155, Column 3: Non-ASCII characters used in regular expression.
+Please make sure you use the correct Reader when you create the parser, one that can handle your character set.
+File "Provider.java" does not exist.  Will create one.
+File "StringProvider.java" does not exist.  Will create one.
+File "StreamProvider.java" does not exist.  Will create one.
+File "TokenMgrException.java" does not exist.  Will create one.
+File "ParseException.java" does not exist.  Will create one.
+File "Token.java" does not exist.  Will create one.
+File "CharStream.java" does not exist.  Will create one.
+File "AbstractCharStream.java" does not exist.  Will create one.
+File "SimpleCharStream.java" does not exist.  Will create one.
+Parser generated with 0 errors and 7 warnings.
+[INFO] Processed 1 grammar
+[INFO] 
+[INFO] --- build-helper:3.6.1:add-source (add-source) @ javaparser-core ---
+[INFO] Source directory: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/javacc-support added.
+[INFO] 
+[INFO] --- templating:3.1.0:filter-sources (filter-src) @ javaparser-core ---
+[INFO] Copying files with filtering to temporary directory.
+[INFO] Copying 1 resource from src/main/java-templates to target/templates-tmp1817022229
+[INFO] Copied 1 files to output directory: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/target/generated-sources/java-templates
+[INFO] Source directory: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/target/generated-sources/java-templates added.
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-core ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-core ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 585 source files with javac [debug target 1.8] to target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/java/com/github/javaparser/printer/configuration/PrettyPrinterConfiguration.java: Some input files use or override a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/java/com/github/javaparser/printer/configuration/PrettyPrinterConfiguration.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/java/com/github/javaparser/ast/Node.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/main/java/com/github/javaparser/ast/Node.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- bnd:6.4.0:bnd-process (default) @ javaparser-core ---
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-core ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-core ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-core ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/target/javaparser-core-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-core ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core/3.28.1-SNAPSHOT/javaparser-core-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core/target/javaparser-core-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core/3.28.1-SNAPSHOT/javaparser-core-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] -----------< com.github.javaparser:javaparser-core-testing >------------
+[INFO] Building com.github.javaparser:javaparser-core-testing 3.28.1-SNAPSHOT [3/9]
+[INFO]   from javaparser-core-testing/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-core-testing ---
+[INFO] 
+[INFO] --- jacoco:0.8.14:prepare-agent (jacoco-initialize) @ javaparser-core-testing ---
+[INFO] jacoco.javaagent set to -javaagent:/Users/krrishbiswas/.m2/repository/org/jacoco/org.jacoco.agent/0.8.14/org.jacoco.agent-0.8.14-runtime.jar=destfile=/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/target/jacoco.exec,includes=com/github/javaparser/**
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-core-testing ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-core-testing ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-core-testing ---
+[INFO] Copying 106 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-core-testing ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 245 source files with javac [debug target 1.8] to target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/src/test/java/com/github/javaparser/JavaParserTest.java: Some input files use or override a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/src/test/java/com/github/javaparser/JavaParserTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/src/test/java/com/github/javaparser/LineSeparatorProcessorTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/src/test/java/com/github/javaparser/LineSeparatorProcessorTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-core-testing ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jacoco:0.8.14:report-aggregate (jacoco-report) @ javaparser-core-testing ---
+[INFO] Analyzed bundle 'javaparser-core' with 641 classes
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-core-testing ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/target/javaparser-core-testing-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-core-testing ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-testing/3.28.1-SNAPSHOT/javaparser-core-testing-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing/target/javaparser-core-testing-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-testing/3.28.1-SNAPSHOT/javaparser-core-testing-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] ---------< com.github.javaparser:javaparser-core-testing-bdd >----------
+[INFO] Building com.github.javaparser:javaparser-core-testing-bdd 3.28.1-SNAPSHOT [4/9]
+[INFO]   from javaparser-core-testing-bdd/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-core-testing-bdd ---
+[INFO] 
+[INFO] --- jacoco:0.8.14:prepare-agent (jacoco-initialize) @ javaparser-core-testing-bdd ---
+[INFO] jacoco.javaagent set to -javaagent:/Users/krrishbiswas/.m2/repository/org/jacoco/org.jacoco.agent/0.8.14/org.jacoco.agent-0.8.14-runtime.jar=destfile=/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/target/jacoco.exec,includes=com/github/javaparser/**
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-core-testing-bdd ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-core-testing-bdd ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-core-testing-bdd ---
+[INFO] Copying 12 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-core-testing-bdd ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 19 source files with javac [debug target 1.8] to target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/test/java/com/github/javaparser/steps/CommentParsingSteps.java: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/test/java/com/github/javaparser/steps/CommentParsingSteps.java uses or overrides a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/test/java/com/github/javaparser/steps/CommentParsingSteps.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/test/java/com/github/javaparser/steps/SharedSteps.java: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/test/java/com/github/javaparser/steps/SharedSteps.java uses unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/src/test/java/com/github/javaparser/steps/SharedSteps.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-core-testing-bdd ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jacoco:0.8.14:report-aggregate (jacoco-report) @ javaparser-core-testing-bdd ---
+[INFO] Analyzed bundle 'javaparser-core' with 641 classes
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-core-testing-bdd ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/target/javaparser-core-testing-bdd-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-core-testing-bdd ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-testing-bdd/3.28.1-SNAPSHOT/javaparser-core-testing-bdd-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-testing-bdd/target/javaparser-core-testing-bdd-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-testing-bdd/3.28.1-SNAPSHOT/javaparser-core-testing-bdd-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] ----------< com.github.javaparser:javaparser-core-generators >----------
+[INFO] Building com.github.javaparser:javaparser-core-generators 3.28.1-SNAPSHOT [5/9]
+[INFO]   from javaparser-core-generators/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-core-generators ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-core-generators ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-core-generators ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 34 source files with javac [debug target 1.8] to target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/src/main/java/com/github/javaparser/generator/core/quality/NotNullGenerator.java: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/src/main/java/com/github/javaparser/generator/core/quality/NotNullGenerator.java uses unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/src/main/java/com/github/javaparser/generator/core/quality/NotNullGenerator.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-core-generators ---
+[INFO] Copying 8 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-core-generators ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug target 1.8] to target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-core-generators ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-core-generators ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/target/javaparser-core-generators-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-core-generators ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-generators/3.28.1-SNAPSHOT/javaparser-core-generators-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-generators/target/javaparser-core-generators-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-generators/3.28.1-SNAPSHOT/javaparser-core-generators-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] -----< com.github.javaparser:javaparser-core-metamodel-generator >------
+[INFO] Building com.github.javaparser:javaparser-core-metamodel-generator 3.28.1-SNAPSHOT [6/9]
+[INFO]   from javaparser-core-metamodel-generator/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-core-metamodel-generator ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-core-metamodel-generator ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-core-metamodel-generator ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 6 source files with javac [debug target 1.8] to target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/src/main/java/com/github/javaparser/generator/AbstractGenerator.java: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/src/main/java/com/github/javaparser/generator/AbstractGenerator.java uses unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/src/main/java/com/github/javaparser/generator/AbstractGenerator.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-core-metamodel-generator ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-core-metamodel-generator ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-core-metamodel-generator ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-core-metamodel-generator ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/target/javaparser-core-metamodel-generator-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-core-metamodel-generator ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-metamodel-generator/3.28.1-SNAPSHOT/javaparser-core-metamodel-generator-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-metamodel-generator/target/javaparser-core-metamodel-generator-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-metamodel-generator/3.28.1-SNAPSHOT/javaparser-core-metamodel-generator-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --------< com.github.javaparser:javaparser-core-serialization >---------
+[INFO] Building com.github.javaparser:javaparser-core-serialization 3.28.1-SNAPSHOT [7/9]
+[INFO]   from javaparser-core-serialization/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-core-serialization ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-core-serialization ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-core-serialization ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug target 1.8] to target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/main/java/com/github/javaparser/serialization/JavaParserJsonDeserializer.java: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/main/java/com/github/javaparser/serialization/JavaParserJsonDeserializer.java uses or overrides a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/main/java/com/github/javaparser/serialization/JavaParserJsonDeserializer.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/main/java/com/github/javaparser/serialization/JavaParserJsonSerializer.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/main/java/com/github/javaparser/serialization/JavaParserJsonSerializer.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-core-serialization ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-core-serialization ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug target 1.8] to target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/test/java/com/github/javaparser/serialization/JavaParserJsonDeserializerTest.java: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/test/java/com/github/javaparser/serialization/JavaParserJsonDeserializerTest.java uses or overrides a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/src/test/java/com/github/javaparser/serialization/JavaParserJsonDeserializerTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-core-serialization ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-core-serialization ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/target/javaparser-core-serialization-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-core-serialization ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-serialization/3.28.1-SNAPSHOT/javaparser-core-serialization-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-core-serialization/target/javaparser-core-serialization-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-core-serialization/3.28.1-SNAPSHOT/javaparser-core-serialization-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --------< com.github.javaparser:javaparser-symbol-solver-core >---------
+[INFO] Building com.github.javaparser:javaparser-symbol-solver-core 3.28.1-SNAPSHOT [8/9]
+[INFO]   from javaparser-symbol-solver-core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-symbol-solver-core ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-symbol-solver-core ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-symbol-solver-core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 172 source files with javac [debug target 1.8] to target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/src/main/java/com/github/javaparser/symbolsolver/javaparsermodel/JavaParserFacade.java: Some input files use or override a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/src/main/java/com/github/javaparser/symbolsolver/javaparsermodel/JavaParserFacade.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/src/main/java/com/github/javaparser/symbolsolver/JavaSymbolSolver.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/src/main/java/com/github/javaparser/symbolsolver/JavaSymbolSolver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-symbol-solver-core ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-symbol-solver-core ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-symbol-solver-core ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-symbol-solver-core ---
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/target/javaparser-symbol-solver-core-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-symbol-solver-core ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-symbol-solver-core/3.28.1-SNAPSHOT/javaparser-symbol-solver-core-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-core/target/javaparser-symbol-solver-core-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-symbol-solver-core/3.28.1-SNAPSHOT/javaparser-symbol-solver-core-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] -------< com.github.javaparser:javaparser-symbol-solver-testing >-------
+[INFO] Building com.github.javaparser:javaparser-symbol-solver-testing 3.28.1-SNAPSHOT [9/9]
+[INFO]   from javaparser-symbol-solver-testing/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ javaparser-symbol-solver-testing ---
+[INFO] 
+[INFO] --- jacoco:0.8.14:prepare-agent (jacoco-initialize) @ javaparser-symbol-solver-testing ---
+[INFO] jacoco.javaagent set to -javaagent:/Users/krrishbiswas/.m2/repository/org/jacoco/org.jacoco.agent/0.8.14/org.jacoco.agent-0.8.14-runtime.jar=destfile=/private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/target/jacoco.exec,includes=com/github/javaparser/**
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ javaparser-symbol-solver-testing ---
+[INFO] skip non existing resourceDirectory /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ javaparser-symbol-solver-testing ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ javaparser-symbol-solver-testing ---
+[INFO] Copying 303 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ javaparser-symbol-solver-testing ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 306 source files with javac [debug target 1.8] to target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/src/test/java/com/github/javaparser/symbolsolver/Issue546Test.java: Some input files use or override a deprecated API.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/src/test/java/com/github/javaparser/symbolsolver/Issue546Test.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/src/test/java/com/github/javaparser/symbolsolver/Issue1491Test.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/src/test/java/com/github/javaparser/symbolsolver/Issue1491Test.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ javaparser-symbol-solver-testing ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jacoco:0.8.14:report-aggregate (jacoco-report) @ javaparser-symbol-solver-testing ---
+[INFO] Analyzed bundle 'javaparser-symbol-solver-core' with 187 classes
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ javaparser-symbol-solver-testing ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/target/javaparser-symbol-solver-testing-3.28.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ javaparser-symbol-solver-testing ---
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/pom.xml to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-symbol-solver-testing/3.28.1-SNAPSHOT/javaparser-symbol-solver-testing-3.28.1-SNAPSHOT.pom
+[INFO] Installing /private/var/folders/gc/fw85bzms2bn583tb98_nbxp40000gn/T/maven-build-runner/javaparser/javaparser-symbol-solver-testing/target/javaparser-symbol-solver-testing-3.28.1-SNAPSHOT.jar to /Users/krrishbiswas/.m2/repository/com/github/javaparser/javaparser-symbol-solver-testing/3.28.1-SNAPSHOT/javaparser-symbol-solver-testing-3.28.1-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for javaparser-parent 3.28.1-SNAPSHOT:
+[INFO] 
+[INFO] javaparser-parent .................................. SUCCESS [  0.063 s]
+[INFO] com.github.javaparser:javaparser-core .............. SUCCESS [  4.132 s]
+[INFO] com.github.javaparser:javaparser-core-testing ...... SUCCESS [  2.251 s]
+[INFO] com.github.javaparser:javaparser-core-testing-bdd .. SUCCESS [  0.883 s]
+[INFO] com.github.javaparser:javaparser-core-generators ... SUCCESS [  0.089 s]
+[INFO] com.github.javaparser:javaparser-core-metamodel-generator SUCCESS [  0.044 s]
+[INFO] com.github.javaparser:javaparser-core-serialization  SUCCESS [  0.052 s]
+[INFO] com.github.javaparser:javaparser-symbol-solver-core  SUCCESS [  0.548 s]
+[INFO] com.github.javaparser:javaparser-symbol-solver-testing SUCCESS [  1.239 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.453 s
+[INFO] Finished at: 2026-01-24T11:30:57+05:30
+[INFO] ------------------------------------------------------------------------
+════════════════════════════════════════════════════════════════════════════════
+[2026-01-24 11:30:57] [STEP 5] Build completed!
+════════════════════════════════════════════════════════════════════════════════
+[2026-01-24 11:30:57] [SUCCESS] BUILD SUCCESSFUL
+[2026-01-24 11:30:57] [INFO] Duration: 10.0s
+[2026-01-24 11:30:57] [INFO] Full build log saved to: /Users/krrishbiswas/Desktop/java-maven-build-runner/dependency-test.log
+[2026-01-24 11:30:57] [INFO] Cleaning up cloned repository...
