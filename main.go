@@ -15,13 +15,6 @@ import (
 // Version information
 var (
 	version = "1.0.0"
-	banner  = `
-   ___                  __  ___                    ___      _ __   __
-  / _ \___ __  _____ _  /  |/  /__ __  _____ ___  / _ )__ __(_) /__/ /__ ____
- / // / _ '/ |/ / _ '/ / /|_/ / _ '/ |/ / -_) _ \/ _  / // / / / _  / -_) __/
-/____/\_,_/|___/\_,_/ /_/  /_/\_,_/|___/\__/_//_/____/\_,_/_/_/\_,_/\__/_/
-                                                                    v%s
-`
 )
 
 // Config holds the application configuration
@@ -35,10 +28,6 @@ type Config struct {
 }
 
 func main() {
-	// Print banner
-	fmt.Printf(banner, version)
-	fmt.Println()
-
 	// Parse flags
 	config := parseFlags()
 
